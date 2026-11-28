@@ -99,4 +99,4 @@ Ve decisión por decisión. Anota la respuesta de cada una.
 
 ---
 
-¿Quieres que preparemos también  [[artky_f0_doc01|el entregable de la Fase 0 en blanco]], para que solo tengas que rellenarlo con sus respuestas después de la reunión? Así sales de la conversación con el entregable casi listo.
+¿Quieres que preparemos también  [[f0-doc01|el entregable de la Fase 0 en blanco]], para que solo tengas que rellenarlo con sus respuestas después de la reunión? Así sales de la conversación con el entregable casi listo.

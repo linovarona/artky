@@ -57,5 +57,16 @@ Porque la llegada de los hijos va a cambiar la disponibilidad de tiempo. ARTKY n
 
 ---
 
-¿Quieres que preparemos también la [[artky_agenda|agenda detallada de esa primera reunión]]
+¿Quieres que preparemos también la [[agenda|agenda detallada de esa primera reunión]]
 (con preguntas concretas y orden de la conversación), para que no se te escape nada importante cuando estén cara a cara?
+
+---
+
+## 📚 Expediente del proyecto
+
+- [[expediente/00-README|Expediente completo]]
+- [[expediente/01-roadmap|Roadmap por fases]]
+- [[expediente/02-wbs|WBS y workstreams]]
+- [[expediente/03-dependencias|Dependencias e hitos]]
+- [[expediente/04-riesgos|Riesgos y decisiones]]
+- [[expediente/05-acuerdos|Acuerdos con la artista]]

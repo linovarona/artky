@@ -17,12 +17,14 @@ Concentrar en un solo lugar el estado, los acuerdos y la documentación viva del
 ## Índice de documentos *(método)*
 | # | Documento | Estado | Dueño | Última actualización |
 |---|---|---|---|---|
-| 00 | [[README-expediente]] | borrador | Tú | 2026-11-24 |
-| 01 | [[roadmap-fases]] | borrador | Tú + ellos | 2026-11-24 |
-| 02 | [[wbs-workstreams]] | pendiente | Tú | — |
-| 03 | [[dependencias-hitos]] | pendiente | Tú | — |
-| 04 | [[riesgos-decisiones]] | pendiente | Tú | — |
-| 05 | [[acuerdos-con-artista]] | pendiente | Tú, validado por ellos | — |
+| 00 | [[00-README]] | borrador | Tú | 2026-11-24 |
+| 01 | [[01-roadmap]] | borrador | Tú + ellos | 2026-11-24 |
+| 02 | [[02-wbs]] | borrador | Tú | — |
+| 03 | [[03-dependencias]] | borrador | Tú | — |
+| 04 | [[04-riesgos]] | borrador | Tú | — |
+| 05 | [[05-acuerdos]] | borrador | Tú, validado por ellos | — |
+| 06 | [[06-metodo]] | borrador | Tú | 2026-11-27 |
+| 07 | [[07-template/contrato]] y [[07-template/factura]] | plantilla | Tú | 2026-11-27 |
 
 ## Acuerdos vigentes *(caso)*
 - Horizonte: 3 meses para todo lo que requiera a la pareja. Embarazo en mes 4.

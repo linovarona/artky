@@ -17,7 +17,7 @@ reutilizable: true
 - Todo lo acordado queda por escrito y con fecha. Lo que no esté aquí, no está acordado.
 - Se revisa al cerrar cada fase. Las modificaciones se registran con fecha y responsable.
 - Los límites de contenido son la parte más sensible: se acuerdan explícitamente y se respetan.
-- Los riesgos remiten a [[riesgos-decisiones]].
+- Los riesgos remiten a [[04-riesgos]].
 
 ## Propósito del acuerdo *(caso)*
 Dejar claro qué hacemos, quién decide qué, qué se cuenta y qué no, y cómo medimos el éxito, para que el proyecto sea del dúo y no solo tuyo.

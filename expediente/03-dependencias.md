@@ -12,7 +12,7 @@ reutilizable: true
 # 03 — Dependencias e hitos
 
 ## Cómo se usa este documento *(método)*
-- Traduce el [[wbs-workstreams]] a una **secuencia temporal** con fechas ancla.
+- Traduce el [[02-wbs]] a una **secuencia temporal** con fechas ancla.
 - Cada hito tiene criterio de cierre verificable (no "terminado", sino "cómo se sabe que está terminado").
 - Las dependencias se leen como "X no puede empezar hasta que Y esté cerrado".
 - Escala de holgura: **Crítica** (sin margen), **Ajustada** (poco margen), **Holgada** (margen amplio).

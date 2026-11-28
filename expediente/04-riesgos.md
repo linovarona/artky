@@ -25,7 +25,7 @@ reutilizable: true
 | R2 | El embarazo (mes 4) reduce aún más su disponibilidad antes de la semana 12 | Media | Alto | Hito duro en semana 12; nada crítico después; plan B con material ya grabado | Tú |
 | R3 | Presupuesto incierto o insuficiente para servicios externos | Media | Medio | Arrancar con herramientas gratuitas; gasto solo en dominio/hosting; decidir tras Fase 0 | Ambos |
 | R4 | Exposición de la historia migratoria de forma que incomode o exotice | Media | Alto | Límites narrativos acordados en Fase 0; revisión de todo contenido por ellos antes de publicar | Ellos |
-| R5 | La pareja no siente el proyecto como suyo y se desentiende | Media | Alto | Gobierno claro (ellos deciden contenido); [[acuerdos-con-artista]] firmado; victorias tempranas | Tú |
+| R5 | La pareja no siente el proyecto como suyo y se desentiende | Media | Alto | Gobierno claro (ellos deciden contenido); [[05-acuerdos]] firmado; victorias tempranas | Tú |
 | R6 | Dependencia de plataformas (redes que cambian reglas o limitan alcance) | Media | Medio | Lista de correo propia desde el MVP; contenido reutilizable en varios canales | Tú |
 | R7 | Sobrecarga de trabajo para ti (20 h/semana) y burnout | Media | Medio | WBS realista; priorizar MVP; revisar carga semanalmente | Tú |
 | R8 | El proyecto no genera ingresos en 3 meses y se percibe como fracaso | Media | Medio | Definir éxito como validación de demanda, no solo ingreso; comunicarlo desde el inicio | Ambos |

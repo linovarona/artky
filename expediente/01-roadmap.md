@@ -20,7 +20,7 @@ reutilizable: true
 ## Vista general *(método)*
 | Fase | Semanas | Foco | Participación de la pareja | Salida principal |
 |---|---|---|---|---|
-| 0 | 1–2 | Acuerdos y límites | Alta | [[acuerdos-con-artista]] inicial |
+| 0 | 1–2 | Acuerdos y límites | Alta | [[05-acuerdos]] inicial |
 | 1 | 2–5 | Identidad y narrativa | Alta | Brief de marca + guion narrativo |
 | 2 | 4–8 | Activos y contenido base | Muy alta | Material grabado y primeras piezas |
 | 3 | 6–10 | MVP de plataforma | Media | Web/landing + canales + primer servicio |
@@ -36,8 +36,8 @@ reutilizable: true
   - Definir qué partes de la historia se pueden contar y cuáles no.
   - Confirmar dedicación y presupuesto.
   - Acordar gobierno (quién decide qué).
-- **Salida**: [[acuerdos-con-artista]] v0.1 firmado por ambas partes.
-- **Riesgo asociado**: baja disponibilidad de la pareja → ver [[riesgos-decisiones]].
+- **Salida**: [[05-acuerdos]] v0.1 firmado por ambas partes.
+- **Riesgo asociado**: baja disponibilidad de la pareja → ver [[04-riesgos]].
 
 ### Fase 1 — Identidad y narrativa (semanas 2–5)
 - **Objetivo**: definir quién es el dúo y cómo se cuenta su historia.
@@ -70,7 +70,7 @@ reutilizable: true
 ## Hitos críticos *(caso)*
 | Hito | Semana | Criterio de cierre |
 |---|---|---|
-| H1 — Acuerdos cerrados | 2 | [[acuerdos-con-artista]] validado por el dúo |
+| H1 — Acuerdos cerrados | 2 | [[05-acuerdos]] validado por el dúo |
 | H2 — Identidad definida | 5 | Brief y guion aprobados por el dúo |
 | H3 — Activos base listos | 8 | Material suficiente para lanzar |
 | H4 — MVP publicado | 10 | Plataforma accesible públicamente |
